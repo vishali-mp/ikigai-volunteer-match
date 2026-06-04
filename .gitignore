@@ -1,0 +1,20 @@
+# Environment
+.env
+
+# Apify / secrets
+apify_api_*
+
+# Output files
+enriched_volunteers_*.csv
+pipeline_run_*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Excel temp files
+~$*.xlsx
